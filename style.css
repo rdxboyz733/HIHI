@@ -1,0 +1,195 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.6;
+  background: #fafafa;
+  color: #333;
+}
+
+
+header {
+  background: linear-gradient(135deg, #ff6f61, #ffcc70);
+  color: #fff;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.hero {
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero h1 span {
+  color: #ffe74c;
+}
+
+.hero p {
+  margin: 15px 0 25px;
+  font-size: 1.3rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #ffe74c;
+  color: #333;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #ff6f61;
+}
+
+
+nav ul {
+  list-style: none;
+  background: #222;
+  padding: 12px 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ffe74c;
+}
+
+
+section {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.skill {
+  color: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.skill.red { background: #ff4c4c; }
+.skill.blue { background: #4ca3ff; }
+.skill.yellow { background: #ffcf4c; color: #333; }
+.skill.green { background: #4cff6b; color: #333; }
+.skill.purple { background: #9c4cff; }
+
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.project-card {
+  padding: 25px;    
+  border-radius: 10px;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card.pink { background: #ff6f91; }
+.project-card.orange { background: #ff9f40; }
+.project-card.teal { background: #20c997; }
+
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: auto;
+  gap: 15px;
+}
+
+form input, form textarea, form button {
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+form input, form textarea {
+  border: 2px solid #ccc;
+}
+
+form textarea {
+  min-height: 120px;
+}
+
+form button {
+  background: linear-gradient(135deg, #ff6f61, #ffcc70);
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  opacity: 0.85;
+}
+
+
+footer {
+  text-align: center;
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.me{
+    text-decoration: underline;
+}
+
+.skil{
+    text-decoration: underline;
+}
+
+.po{
+    text-decoration: underline;
+}
+
+.co{
+    text-decoration: underline;
+}
